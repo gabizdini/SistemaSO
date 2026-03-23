@@ -1,0 +1,14 @@
+C:\Users\deleg\Desktop\MeuSO\bin\Debug\net10.0-windows\MeuSO.exe
+C:\Users\deleg\Desktop\MeuSO\bin\Debug\net10.0-windows\MeuSO.deps.json
+C:\Users\deleg\Desktop\MeuSO\bin\Debug\net10.0-windows\MeuSO.runtimeconfig.json
+C:\Users\deleg\Desktop\MeuSO\bin\Debug\net10.0-windows\MeuSO.dll
+C:\Users\deleg\Desktop\MeuSO\bin\Debug\net10.0-windows\MeuSO.pdb
+C:\Users\deleg\Desktop\MeuSO\obj\Debug\net10.0-windows\MeuSO.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\deleg\Desktop\MeuSO\obj\Debug\net10.0-windows\MeuSO.AssemblyInfoInputs.cache
+C:\Users\deleg\Desktop\MeuSO\obj\Debug\net10.0-windows\MeuSO.AssemblyInfo.cs
+C:\Users\deleg\Desktop\MeuSO\obj\Debug\net10.0-windows\MeuSO.csproj.CoreCompileInputs.cache
+C:\Users\deleg\Desktop\MeuSO\obj\Debug\net10.0-windows\MeuSO.dll
+C:\Users\deleg\Desktop\MeuSO\obj\Debug\net10.0-windows\refint\MeuSO.dll
+C:\Users\deleg\Desktop\MeuSO\obj\Debug\net10.0-windows\MeuSO.pdb
+C:\Users\deleg\Desktop\MeuSO\obj\Debug\net10.0-windows\MeuSO.genruntimeconfig.cache
+C:\Users\deleg\Desktop\MeuSO\obj\Debug\net10.0-windows\ref\MeuSO.dll
